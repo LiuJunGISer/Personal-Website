@@ -359,7 +359,6 @@ footer p {
 
   .hero,
   .timeline-card,
-  .project-showcase,
   .video-section {
     grid-template-columns: 1fr;
   }
