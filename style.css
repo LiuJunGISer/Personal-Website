@@ -258,7 +258,16 @@ li + li {
 .feature-card {
   padding: clamp(24px, 4vw, 40px);
 }
+.project-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+  gap: clamp(28px, 4vw, 48px);
+  align-items: center;
+}
 
+.project-demo video {
+  margin: 0;
+}
 .video-section {
   display: grid;
   grid-template-columns: minmax(220px, 0.55fr) minmax(0, 1fr);
@@ -350,6 +359,7 @@ footer p {
 
   .hero,
   .timeline-card,
+  .project-showcase,
   .video-section {
     grid-template-columns: 1fr;
   }
