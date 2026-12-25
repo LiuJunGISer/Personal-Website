@@ -2,27 +2,28 @@ const translations = {
   en: {
     "nav.home": "Home",
     "nav.education": "Education",
+    "nav.work": "Work",
     "nav.research": "Research",
     "nav.projects": "Projects",
     "nav.skills": "Skills",
     "nav.awards": "Awards",
     "nav.contact": "Contact",
-    "home.label": "Academic & Technical Portfolio",
-    "home.name": "Liu Jun",
-    "home.role": "Geospatial Information Science | Remote Sensing | Climate & Urban Analytics",
-    "home.intro": "I am an undergraduate student in Geographical Information Science at Nanjing Normal University, with research interests in remote sensing, spatial analysis, climate variability, urban thermal environments, and WebGIS visualization.",
-    "home.interest1": "Remote sensing image processing",
-    "home.interest2": "Climate and precipitation variability",
-    "home.interest3": "Urban heat island analysis",
-    "home.interest4": "WebGIS and spatial visualization",
-    "section.educationLabel": "Education",
+    "home.intro": "My research interests lie at the intersection of climate science, interpretable machine learning, and artificial intelligence, with a particular focus on understanding, modeling, and solving complex systems.",
+    "home.interests": "Research Interests",
+    "section.workTitle": "Work Experience",
+    "work.school": "Westlake University",
+    "work.department": "School of Engineering, Department of Artificial Intelligence",
+    "work.time": "October 2026 – Present",
+    "projects.webgis.link": "Open Nantong Dialect Map",
+    "home.interest1": "Climate Modeling and Dynamics",
+    "home.interest2": "Interpretable Multimodal Data-Driven Learning and Optimization",
+    "home.interest3": "General-Purpose Optimization and Decision-Making with Large Language Models and AI Agents",
     "section.educationTitle": "Academic Background",
     "education.school": "Nanjing Normal University",
     "education.degree": "Bachelor of Geographical Information Science",
     "education.time": "Nanjing, China | Sep 2022 - Jun 2026",
     "education.coursesTitle": "Major Courses",
     "education.courses": "Spatial Data Structure, Remote Sensing Digital Image Processing, Principles of Spatial Database, C++ and GIS Kernel Programming, Remote Sensing Geographic Analysis, Frontiers of Earth System Modeling.",
-    "section.researchLabel": "Research Experience",
     "section.researchTitle": "Research Themes & Contributions",
     "research.thesis.date": "Oct 2025 - Mar 2026",
     "research.thesis.title": "Subtropical High Intensity during Warm Periods and Its Influence on Precipitation in Eastern China",
@@ -47,7 +48,6 @@ const translations = {
     "research.poplar.role": "Project Leader | School-Level Innovation Project",
     "research.poplar.p1": "Quantified carbon stocks and carbon flows in plantation ecosystems using replacement-cost accounting methods.",
     "research.poplar.p2": "Conducted field interviews and questionnaire surveys to estimate carbon budgets associated with plantation management.",
-    "section.projectsLabel": "Projects",
     "section.projectsTitle": "WebGIS & Technical Projects",
     "projects.webgis.date": "Jun 2025",
     "projects.webgis.title": "Nantong Dialect Interactive WebGIS Platform",
@@ -60,7 +60,6 @@ const translations = {
     "projects.tech.title": "Coming soon",
     "projects.tech.text": "This section is reserved for future technical project demos, prototypes, and research tools.",
     "projects.tech.videoFallback": "Your browser does not support embedded video.",
-    "section.skillsLabel": "Skills",
     "section.skillsTitle": "Technical Toolkit",
     "skills.geo.title": "Geospatial & Remote Sensing",
     "skills.geo.text": "ArcGIS Pro, ENVI, spatial analysis, raster and vector data processing, remote sensing image processing, SWAT model.",
@@ -70,41 +69,40 @@ const translations = {
     "skills.web.text": "Vue 3, TypeScript, Mapbox GL JS, GeoJSON, Geoserver.",
     "skills.env.title": "Computing Environment",
     "skills.env.text": "Linux, Git version control, PostGIS spatial database, Docker containerization.",
-    "section.awardsLabel": "Awards",
     "section.awardsTitle": "Honors & Recognition",
     "awards.a1": "National Encouragement Scholarship, 2024-2025",
     "awards.a2": "Outstanding Student Scholarship, Special Prize, 2022-2023",
     "awards.a3": "Outstanding Student Scholarship, Third Prize, 2025-2026",
     "awards.a4": "Second Prize, Cartographic Design Category, 6th \"SuperMap Cup\" University GIS Skills Competition, Jan 2026",
-    "section.contactLabel": "Contact",
     "section.contactTitle": "Get in Touch",
     "contact.location": "Nanjing, China",
     "footer.text": "Fueled by curiosity."
   },
   zh: {
     "nav.home": "首页",
-    "nav.education": "教育经历",
+    "nav.education": "学术背景",
+    "nav.work": "工作经历",
     "nav.research": "研究经历",
     "nav.projects": "项目经历",
     "nav.skills": "技能",
     "nav.awards": "奖项",
     "nav.contact": "联系方式",
-    "home.label": "个人学术与技术主页",
-    "home.name": "刘俊",
-    "home.role": "地理信息科学 | 遥感 | 气候与城市环境分析",
-    "home.intro": "南京师范大学地理信息科学本科生，研究兴趣包括遥感影像处理、空间分析、气候变化与降水异常、城市热环境以及 WebGIS 可视化。",
-    "home.interest1": "遥感影像处理",
-    "home.interest2": "气候与降水变化",
-    "home.interest3": "城市热岛分析",
-    "home.interest4": "WebGIS 与空间可视化",
-    "section.educationLabel": "教育经历",
+    "home.intro": "我的研究兴趣位于气候科学、可解释机器学习与人工智能的交叉领域，关注复杂系统的理解、建模与智能求解。",
+    "home.interests": "研究方向",
+    "section.workTitle": "工作经历",
+    "work.school": "西湖大学",
+    "work.department": "工学院 人工智能系",
+    "work.time": "2026年10月至今",
+    "projects.webgis.link": "进入南通方言地图",
+    "home.interest1": "气候模拟与气候动力学",
+    "home.interest2": "可解释的多模态数据驱动学习与优化",
+    "home.interest3": "基于大模型与智能体的通用优化与决策",
     "section.educationTitle": "学术背景",
     "education.school": "南京师范大学",
     "education.degree": "地理信息科学 本科",
     "education.time": "中国南京 | 2022 年 9 月 - 2026 年 6 月",
     "education.coursesTitle": "主要课程",
     "education.courses": "空间数据结构、遥感数字图像处理、空间数据库原理、C++ 与 GIS 内核编程、遥感地理分析、地球系统模式前沿等。",
-    "section.researchLabel": "研究经历",
     "section.researchTitle": "研究主题与贡献",
     "research.thesis.date": "2025 年 10 月 - 2026 年 3 月",
     "research.thesis.title": "暖期副热带高压强度及其对中国东部降水的影响",
@@ -129,7 +127,6 @@ const translations = {
     "research.poplar.role": "项目负责人 | 院级创新项目",
     "research.poplar.p1": "采用重置成本核算方法量化人工林生态系统碳储量与碳流动。",
     "research.poplar.p2": "开展实地访谈与问卷调查，估算人工林经营管理相关碳收支。",
-    "section.projectsLabel": "项目经历",
     "section.projectsTitle": "WebGIS 与技术项目",
     "projects.webgis.date": "2025 年 6 月",
     "projects.webgis.title": "南通方言交互式 WebGIS 平台",
@@ -142,7 +139,6 @@ const translations = {
     "projects.tech.title": "即将上线",
     "projects.tech.text": "该区域预留用于展示后续技术项目演示、原型系统和科研工具。",
     "projects.tech.videoFallback": "你的浏览器不支持内嵌视频播放。",
-    "section.skillsLabel": "技能",
     "section.skillsTitle": "技术工具箱",
     "skills.geo.title": "地理空间与遥感",
     "skills.geo.text": "ArcGIS Pro、ENVI、空间分析、栅格与矢量数据处理、遥感影像处理、SWAT 模型。",
@@ -152,13 +148,11 @@ const translations = {
     "skills.web.text": "Vue 3、TypeScript、Mapbox GL JS、GeoJSON、Geoserver。",
     "skills.env.title": "计算环境",
     "skills.env.text": "Linux、Git 版本控制、PostGIS 空间数据库、Docker 容器化。",
-    "section.awardsLabel": "奖项",
     "section.awardsTitle": "荣誉与奖励",
     "awards.a1": "国家励志奖学金，2024-2025",
     "awards.a2": "优秀学生奖学金特等奖，2022-2023",
     "awards.a3": "优秀学生奖学金三等奖，2025-2026",
     "awards.a4": "第六届“SuperMap 杯”高校 GIS 大赛地图设计组二等奖，2026 年 1 月",
-    "section.contactLabel": "联系方式",
     "section.contactTitle": "联系我",
     "contact.location": "中国南京",
     "footer.text": "一直在路上。"
@@ -178,7 +172,9 @@ function setLanguage(lang) {
   });
 
   languageButtons.forEach((button) => {
-    button.classList.toggle("active", button.dataset.lang === lang);
+    const active = button.dataset.lang === lang;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", active);
   });
 
   document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
@@ -190,3 +186,59 @@ languageButtons.forEach((button) => {
 });
 
 setLanguage(localStorage.getItem("preferredLanguage") || "en");
+
+// Atmospheric streamlines and a network of sampling points form the hero background.
+const field = document.querySelector(".climate-field");
+const context = field.getContext("2d");
+
+function drawClimateField() {
+  const { width, height } = field.getBoundingClientRect();
+  const scale = Math.min(window.devicePixelRatio, 2);
+  field.width = Math.round(width * scale);
+  field.height = Math.round(height * scale);
+  context.scale(scale, scale);
+
+  const centerX = width * 0.48;
+  const centerY = height * 0.42;
+  const radius = Math.min(width, height * 1.4);
+  const colors = context.createLinearGradient(0, 0, width, 0);
+  colors.addColorStop(0, "rgba(50, 136, 244, 0.03)");
+  colors.addColorStop(0.28, "rgba(70, 152, 255, 0.12)");
+  colors.addColorStop(0.48, "rgba(91, 247, 240, 0.42)");
+  colors.addColorStop(0.65, "rgba(66, 193, 221, 0.12)");
+  colors.addColorStop(1, "rgba(104, 207, 255, 0.25)");
+  context.strokeStyle = colors;
+  context.lineWidth = 0.9;
+
+  for (let line = 0; line < 44; line++) {
+    context.beginPath();
+    for (let step = 0; step <= 220; step++) {
+      const distance = radius * (0.035 + step / 300);
+      const angle = line * Math.PI / 22 + 1.35 * Math.log(distance / radius);
+      const x = centerX + distance * Math.cos(angle) * 1.55;
+      const y = centerY + distance * Math.sin(angle) * 0.75 + (x - centerX) * 0.18;
+      context.lineTo(x, y);
+    }
+    context.stroke();
+  }
+
+  const points = [];
+  for (let i = 0; i < 72; i++) {
+    const x = width * (0.58 + 0.42 * (0.618 * i % 1));
+    const y = height * (0.465 * i % 1);
+    for (const point of points) {
+      if (Math.hypot(point.x - x, point.y - y) > 95) continue;
+      context.beginPath();
+      context.moveTo(point.x, point.y);
+      context.lineTo(x, y);
+      context.stroke();
+    }
+    points.push({ x, y });
+    context.beginPath();
+    context.arc(x, y, i % 5 === 0 ? 2.5 : 1.2, 0, Math.PI * 2);
+    context.fillStyle = "rgba(122, 223, 255, 0.45)";
+    context.fill();
+  }
+}
+
+new ResizeObserver(drawClimateField).observe(field);

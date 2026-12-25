@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Liu Jun - Geospatial analysis, remote sensing, climate and urban environment research portfolio.">
-  <title>Liu Jun | Academic & Technical Portfolio</title>
+  <meta name="description" content="LiuJun | Climate science, interpretable machine learning, and artificial intelligence.">
+  <title>LiuJun | Academic & Technical Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home">Liu Jun</a>
+    <a class="brand" href="#home">LiuJun</a>
     <nav class="nav-links" aria-label="Primary navigation">
       <a href="#home" data-i18n="nav.home">Home</a>
       <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#research" data-i18n="nav.research">Research</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
       <a href="#skills" data-i18n="nav.skills">Skills</a>
@@ -21,52 +22,46 @@
     </nav>
     <div class="language-switch" aria-label="Language switcher">
       <button class="lang-btn active" type="button" data-lang="en">English</button>
-      <button class="lang-btn" type="button" data-lang="zh">Chinese</button>
+      <button class="lang-btn" type="button" data-lang="zh" lang="zh-CN">中文</button>
     </div>
   </header>
 
   <main>
     <section id="home" class="hero">
+      <canvas class="climate-field" aria-hidden="true"></canvas>
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="home.label">Academic & Technical Portfolio</p>
-        <h1 data-i18n="home.name">Liu Jun</h1>
-        <h2 data-i18n="home.role">Geospatial Information Science | Remote Sensing | Climate & Urban Analytics</h2>
-        <p class="intro" data-i18n="home.intro">
-          I am an undergraduate student in Geographical Information Science at Nanjing Normal University, with research interests in remote sensing, spatial analysis, climate variability, urban thermal environments, and WebGIS visualization.
-        </p>
-        <div class="interest-list" aria-label="Research interests">
-          <span data-i18n="home.interest1">Remote sensing image processing</span>
-          <span data-i18n="home.interest2">Climate and precipitation variability</span>
-          <span data-i18n="home.interest3">Urban heat island analysis</span>
-          <span data-i18n="home.interest4">WebGIS and spatial visualization</span>
-        </div>
+        <h1>LiuJun</h1>
+        <p class="intro" data-i18n="home.intro">My research interests lie at the intersection of climate science, interpretable machine learning, and artificial intelligence, with a particular focus on understanding, modeling, and solving complex systems.</p>
       </div>
-      <figure class="profile-panel">
-        <img src="assets/profile.jpg" alt="Profile portrait placeholder for Liu Jun">
-      </figure>
+      <div class="interests">
+        <h2 data-i18n="home.interests">Research Interests</h2>
+        <ul class="interest-list">
+          <li data-i18n="home.interest1">Climate Modeling and Dynamics</li>
+          <li data-i18n="home.interest2">Interpretable Multimodal Data-Driven Learning and Optimization</li>
+          <li data-i18n="home.interest3">General-Purpose Optimization and Decision-Making with Large Language Models and AI Agents</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="section-heading">
-        <p data-i18n="section.educationLabel">Education</p>
+    <div class="background section">
+      <section id="education">
         <h2 data-i18n="section.educationTitle">Academic Background</h2>
-      </div>
-      <article class="timeline-card">
-        <div>
-          <h3 data-i18n="education.school">Nanjing Normal University</h3>
-          <p data-i18n="education.degree">Bachelor of Geographical Information Science</p>
-          <p class="muted" data-i18n="education.time">Nanjing, China | Sep 2022 - Jun 2026</p>
-        </div>
-        <div>
-          <h4 data-i18n="education.coursesTitle">Major Courses</h4>
-          <p data-i18n="education.courses">Spatial Data Structure, Remote Sensing Digital Image Processing, Principles of Spatial Database, C++ and GIS Kernel Programming, Remote Sensing Geographic Analysis, Frontiers of Earth System Modeling.</p>
-        </div>
-      </article>
-    </section>
+        <h3 data-i18n="education.school">Nanjing Normal University</h3>
+        <p data-i18n="education.degree">Bachelor of Geographical Information Science</p>
+        <p class="muted" data-i18n="education.time">Nanjing, China | Sep 2022 - Jun 2026</p>
+        <h4 data-i18n="education.coursesTitle">Major Courses</h4>
+        <p data-i18n="education.courses">Spatial Data Structure, Remote Sensing Digital Image Processing, Principles of Spatial Database, C++ and GIS Kernel Programming, Remote Sensing Geographic Analysis, Frontiers of Earth System Modeling.</p>
+      </section>
+      <section id="work">
+        <h2 data-i18n="section.workTitle">Work Experience</h2>
+        <h3 data-i18n="work.school">Westlake University</h3>
+        <p data-i18n="work.department">School of Engineering, Department of Artificial Intelligence</p>
+        <p class="muted" data-i18n="work.time">October 2026 – Present</p>
+      </section>
+    </div>
 
     <section id="research" class="section alt-section">
       <div class="section-heading">
-        <p data-i18n="section.researchLabel">Research Experience</p>
         <h2 data-i18n="section.researchTitle">Research Themes & Contributions</h2>
       </div>
       <div class="card-grid">
@@ -117,10 +112,9 @@
 
     <section id="projects" class="section">
       <div class="section-heading">
-        <p data-i18n="section.projectsLabel">Projects</p>
         <h2 data-i18n="section.projectsTitle">WebGIS & Technical Projects</h2>
       </div>
-          <article class="feature-card project-showcase">
+      <article class="feature-card project-showcase">
         <div class="project-copy">
           <p class="date" data-i18n="projects.webgis.date">Jun 2025</p>
           <h3 data-i18n="projects.webgis.title">Nantong Dialect Interactive WebGIS Platform</h3>
@@ -138,6 +132,7 @@
               href="https://nantong-dialect-map-v3-weld.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
+              data-i18n="projects.webgis.link"
             >
               Open Nantong Dialect Map / 进入南通方言地图
             </a>
@@ -155,7 +150,6 @@
 
     <section id="skills" class="section alt-section">
       <div class="section-heading">
-        <p data-i18n="section.skillsLabel">Skills</p>
         <h2 data-i18n="section.skillsTitle">Technical Toolkit</h2>
       </div>
       <div class="skill-grid">
@@ -180,7 +174,6 @@
 
     <section id="awards" class="section">
       <div class="section-heading">
-        <p data-i18n="section.awardsLabel">Awards</p>
         <h2 data-i18n="section.awardsTitle">Honors & Recognition</h2>
       </div>
       <ul class="award-list">
@@ -193,7 +186,6 @@
 
     <section id="contact" class="section contact-section">
       <div class="section-heading">
-        <p data-i18n="section.contactLabel">Contact</p>
         <h2 data-i18n="section.contactTitle">Get in Touch</h2>
       </div>
       <div class="contact-card">
