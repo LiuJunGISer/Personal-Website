@@ -21,7 +21,7 @@ const translations = {
     "section.educationTitle": "Academic Background",
     "education.school": "Nanjing Normal University",
     "education.degree": "Bachelor of Geographical Information Science",
-    "education.time": "Nanjing, China | Sep 2022 - Jun 2026",
+    "education.time": "China | Sep 2022 - Jun 2026",
     "education.coursesTitle": "Major Courses",
     "education.courses": "Spatial Data Structure, Remote Sensing Digital Image Processing, Principles of Spatial Database, C++ and GIS Kernel Programming, Remote Sensing Geographic Analysis, Frontiers of Earth System Modeling.",
     "section.researchTitle": "Research Themes & Contributions",
@@ -75,7 +75,7 @@ const translations = {
     "awards.a3": "Outstanding Student Scholarship, Third Prize, 2025-2026",
     "awards.a4": "Second Prize, Cartographic Design Category, 6th \"SuperMap Cup\" University GIS Skills Competition, Jan 2026",
     "section.contactTitle": "Get in Touch",
-    "contact.location": "Nanjing, China",
+    "contact.location": "China",
     "footer.text": "Fueled by curiosity."
   },
   zh: {
@@ -94,13 +94,13 @@ const translations = {
     "work.department": "工学院 人工智能系",
     "work.time": "2026年10月至今",
     "projects.webgis.link": "进入南通方言地图",
-    "home.interest1": "气候模拟与气候动力学",
+    "home.interest1": "气候模拟与动力学",
     "home.interest2": "可解释的多模态数据驱动学习与优化",
     "home.interest3": "基于大模型与智能体的通用优化与决策",
     "section.educationTitle": "学术背景",
     "education.school": "南京师范大学",
     "education.degree": "地理信息科学 本科",
-    "education.time": "中国南京 | 2022 年 9 月 - 2026 年 6 月",
+    "education.time": "中国 | 2022 年 9 月 - 2026 年 6 月",
     "education.coursesTitle": "主要课程",
     "education.courses": "空间数据结构、遥感数字图像处理、空间数据库原理、C++ 与 GIS 内核编程、遥感地理分析、地球系统模式前沿等。",
     "section.researchTitle": "研究主题与贡献",
@@ -154,7 +154,7 @@ const translations = {
     "awards.a3": "优秀学生奖学金三等奖，2025-2026",
     "awards.a4": "第六届“SuperMap 杯”高校 GIS 大赛地图设计组二等奖，2026 年 1 月",
     "section.contactTitle": "联系我",
-    "contact.location": "中国南京",
+    "contact.location": "中国",
     "footer.text": "一直在路上。"
   }
 };
